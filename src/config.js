@@ -8,7 +8,7 @@ export const pageConfig = {
   cta: {
     id: "rsvp",
     title: "Confirmar Presença",
-    description: "Sua presença é muito importante para nós. Por favor, confirme até o dia 10 de Novembro.",
+    description: "Sua presença é muito importante para nós. Por favor, confirme até o dia 26 de Dezembro.",
     buttonText: "Confirmar agora",
     url: "https://wa.me/5511927306192?text=Olá!%20Gostaria%20de%20confirmar%20minha%20presença%20no%20casamento.",
     image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=80",
